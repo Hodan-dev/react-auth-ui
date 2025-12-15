@@ -35,3 +35,4 @@ A fake token is stored in `localStorage` to represent a logged-in user.
 ### Install dependencies
 ```bash
 npm install
+"# react-auth-ui" 
